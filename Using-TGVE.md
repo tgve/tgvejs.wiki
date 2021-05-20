@@ -32,8 +32,7 @@ spatial data.
 Current version of the eAtlas does not provide much customisation out of
 the box. However, it is in the planned work to provide configurations
 using easy to use techqniues. See [Roadmap](#Roadmap) section for
-details. `<For detailed documentation/paper about eAtlas please see
-xyz>`
+details.
 
 ## npm package
 
