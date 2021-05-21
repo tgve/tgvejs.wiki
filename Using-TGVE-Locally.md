@@ -31,6 +31,9 @@ application, therefore we can check:
 
 ``` r
 library(geoplumber)
+# install.packages("devtools")
+# get geoplumber from GitHub
+# devtools::install_github("https://github.com/ATFutures/geoplumber.git")
 setwd(tgve)
 gp_is_wd_geoplumber()
 ```
