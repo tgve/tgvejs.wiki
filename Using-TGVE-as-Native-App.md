@@ -29,7 +29,7 @@ yarn install
     ## Done in 22.34s.
 
 Before Tauri can bundle the application, we must build it and that is
-easy in a CRA app:
+easy in a CRA app. Please note that in the chunk below the cloned template repo has a slight config over a standard CRA app with `--max_old_space_size` value specified due to Plotly bundle size:
 
 ``` sh
 yarn run build
