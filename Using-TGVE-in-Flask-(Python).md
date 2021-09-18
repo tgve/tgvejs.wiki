@@ -1,3 +1,5 @@
+Doc In Progress (DIP)
+
 This may sound obvious to experts but I am sure there are people out there who might ask whether it is possible to use the front-end (npm package) in a Flas app?
 
 ## What is Flask?
@@ -37,7 +39,7 @@ Quick explanation of the Python script is that first route ("/") serves what is 
 We just need to run `python tgve.py` assuming you saved the script in `tgve.py` file and you have your environment setup for Python. You should see something like this (notice the famous Flask port 5000):
 <img src="https://user-images.githubusercontent.com/408568/133886684-e9266d1b-79ab-43e5-8606-84dc8b26da2a.png" width="100%" />
 
-## Passing variables to TGVE
+## Serving data to TGVE
 
 
 TODO: add full docs + code in.
