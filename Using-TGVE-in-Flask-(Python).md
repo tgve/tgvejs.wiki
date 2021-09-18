@@ -10,7 +10,7 @@ So TGVE must also be able to run within a flask app.
 
 ## Using the template repository (Create React App)
 
-Please refer to the TGVE docs or Create React App to build the template repository where you have a `build` folder that includes `index.html` and the full application. What we are going to do is simply get this to be served by Flask. In the next section we will see how we can pass variables to TGVE from Python. You also need to be familiar with working with Flask but we take that as given as you are reading this entry. For now [this](https://stackoverflow.com/a/45634550) simple Python script slightly modified to be enough:
+Please refer to the TGVE docs or Create React App to build the template repository where you have a `build` folder that includes `index.html` and the full application. What we are going to do is simply get this to be served by Flask. In the next section we will see how we can pass variables to TGVE from Python. You also need to be familiar with working with Flask but we take that as given as you are reading this entry. For now [this](https://stackoverflow.com/a/45634550) simple Python script slightly modified should be enough:
 
 ```python
 # tgve.py
