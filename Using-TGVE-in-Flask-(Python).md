@@ -12,7 +12,7 @@ So TGVE must also be able to run within a flask app.
 
 ## Using the template repository (Create React App)
 
-Please refer to the TGVE docs or Create React App to build the template repository where you have a `build` folder that includes `index.html` and the full application. What we are going to do is simply get this to be served by Flask. In the next section we will see how we can pass variables to TGVE from Python. You also need to be familiar with working with Flask but we take that as given as you are reading this entry. For now [this](https://stackoverflow.com/a/45634550) simple Python script slightly modified should be enough:
+What we are going to do is simply get the build output of the `template-repository` application to be served by Flask. In the next section we will see how we can pass variables to TGVE from Python and also briefly outline how we need to rebuild front-end. Please refer to the TGVE docs or Create React App for more. You also need to be familiar with working with Flask but we take that as given as you are reading this entry. For now [this](https://stackoverflow.com/a/45634550) simple Python script slightly modified should be enough:
 
 ```python
 # tgve.py
@@ -35,9 +35,12 @@ if __name__ == '__main__':
     app.run(use_reloader=True, port=5000, threaded=True)
 ```
 Quick explanation of the Python script is that first route ("/") serves what is inside the `static_folder` path. The second route (`/<path:path>`) checks the provided path against the static folder, if it exists it would serve it (such as a js file in our case) if not it would fallback to static folder's `index.html` file.
-So, what is our static directory? That would be the output of a standard build command of a Create React App's react-scripts library. Please consult the README section on this but in short, if you have node and npm package manager setup, then:
 
-Clone the template repositoryRun yarn andRun yarn run build
+So, what is our static directory? That would be the output of a standard build command of a Create React App's react-scripts library. Again, please consult the README section on this but in short, if you have node and npm package manager setup, then:
+
+1. Clone the template repository
+2. Run yarn and
+3. Run yarn run build
 
 Then under your clones path you would have a build directory. That is our static directory. Just add that path to the above Python code.
 
