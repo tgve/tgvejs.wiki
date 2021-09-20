@@ -1,7 +1,7 @@
 Doc In Progress (DIP)
 
-Last updated: 20th Sep 2021
-Min TGVE version: 1.3.4-beta.0
+* Last updated: 20th Sep 2021
+* Min TGVE version: 1.3.4-beta.1
 
 This may sound obvious to experts but I am sure there are people out there who might ask whether it is possible to use the front-end (npm package) in a Flas app?
 
@@ -88,7 +88,6 @@ and amend the above script to:
  
  if __name__ == '__main__':
      app.run(use_reloader=True, port=5000, threaded=True)
-~                                                              
 ```
 
 ```sh
