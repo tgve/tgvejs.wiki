@@ -35,7 +35,12 @@ if __name__ == '__main__':
     app.run(use_reloader=True, port=5000, threaded=True)
 ```
 Quick explanation of the Python script is that first route ("/") serves what is inside the `static_folder` path. The second route (`/<path:path>`) checks the provided path against the static folder, if it exists it would serve it (such as a js file in our case) if not it would fallback to static folder's `index.html` file.
- 
+So, what is our static directory? That would be the output of a standard build command of a Create React App's react-scripts library. Please consult the README section on this but in short, if you have node and npm package manager setup, then:
+
+Clone the template repositoryRun yarn andRun yarn run build
+
+Then under your clones path you would have a build directory. That is our static directory. Just add that path to the above Python code.
+
 We just need to run `python tgve.py` assuming you saved the script in `tgve.py` file and you have your environment setup for Python. You should see something like this (notice the famous Flask port 5000):
 <img src="https://user-images.githubusercontent.com/408568/133886684-e9266d1b-79ab-43e5-8606-84dc8b26da2a.png" width="100%" />
 
