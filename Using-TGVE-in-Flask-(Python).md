@@ -36,7 +36,7 @@ if __name__ == '__main__':
 ```
 Quick explanation of the Python script is that first route ("/") serves what is inside the `static_folder` path. The second route (`/<path:path>`) checks the provided path against the static folder, if it exists it would serve it (such as a js file in our case) if not it would fallback to static folder's `index.html` file.
 
-So, what is our static directory? That would be the output of a standard build command of a Create React App's react-scripts library. Again, please consult the README section on this but in short, if you have node and npm package manager setup, then:
+So, what is our static directory? That would be the output of a standard build command of a Create React App's react-scripts library. Again, please consult the README section on this but in short, if you have node and npm package manager [setup](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm), then:
 
 1. Clone the template repository
 2. Run yarn and
