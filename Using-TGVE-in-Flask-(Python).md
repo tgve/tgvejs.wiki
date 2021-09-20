@@ -58,7 +58,7 @@ and amend the above script to:
  from flask import Flask, send_from_directory
  from flask_cors import CORS, cross_origin
  
- app = Flask(__name__, static_folder='/home/layik/code/eatlas-template/build/')
+ app = Flask(__name__, static_folder='path_to_template_repo/build/')
  cors = CORS(app)
  app.config['CORS_HEADERS'] = 'Content-Type'
  
