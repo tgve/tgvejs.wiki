@@ -40,6 +40,45 @@ We just need to run `python tgve.py` assuming you saved the script in `tgve.py` 
 <img src="https://user-images.githubusercontent.com/408568/133886684-e9266d1b-79ab-43e5-8606-84dc8b26da2a.png" width="100%" />
 
 ## Serving data to TGVE
+Just like any other web application, we can setup our data end-points and let TGVE know about it and deploy the application in a Python environment. Let's say we like to serve a simple GeoJSON file of United Kingdom's Upper Tier Local Authority geographies in a file named `las.geojson`, so long as we can serve this as JSON, TGVE should be able to parse it ([CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) permitting).
 
+Now, if we rebuild our app with our Flask as the "origin" then we should not hit CORS as by default Flask has CORS turned on, and it seems enabling CORS requires some work. So let us rebuild TGVE with (see the repository's README for more):
 
-TODO: add full docs + code in.
+```js
+REACT_APP_DEFAULT_URL=http://localhost:5000/las.geojson yarn build
+```
+This means, we are passing our local development environment with the data we want TGVE to consume. If we were to say host our app on GitHub pages and like to enable CORS on Flask, then we DO need to change our `tgve.py` file above. Install this flask module:
+
+```sh
+pip install -U flask-cors
+```
+and amend the above script to:
+```py
+ import os
+ from flask import Flask, send_from_directory
+ from flask_cors import CORS, cross_origin
+ 
+ app = Flask(__name__, static_folder='/home/layik/code/eatlas-template/build/')
+ cors = CORS(app)
+ app.config['CORS_HEADERS'] = 'Content-Type'
+ 
+ # Serve React App
+ @app.route('/', defaults={'path': ''})
+ @app.route('/<path:path>')
+ @cross_origin()
+ def serve(path):
+     if path != "" and os.path.exists(app.static_folder + '/' + path):
+         return send_from_directory(app.static_folder, path)
+     else:
+         return send_from_directory(app.static_folder, 'index.html')
+ 
+ 
+ if __name__ == '__main__':
+     app.run(use_reloader=True, port=5000, threaded=True)
+~                                                              
+```
+
+```sh
+REACT_APP_DEFAULT_URL=http://localhost:5000/las.geojson yarn run build` 
+```
+Now, the underlying TGVE instance would be looking at the above URL to fetch data.
