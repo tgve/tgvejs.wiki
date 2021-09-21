@@ -15,7 +15,7 @@ So TGVE must also be able to run within a flask app.
 
 ## Using the template repository (Create React App)
 
-What we are going to do is simply get the build output of the `template-repository` application to be served by Flask. In the next section we will see how we can pass variables to TGVE from Python and also briefly outline how we need to rebuild front-end. Please refer to the TGVE docs or Create React App for more. You also need to be familiar with working with Flask but we take that as given as you are reading this entry. For now [this](https://stackoverflow.com/a/45634550) simple Python script slightly modified should be enough:
+What we are going to do is simply get the `build` output of the [`eatlas-template`](https://github.com/tgve/eatlas-template) repository to be served by Flask. In the next section we will see how we can pass variables to TGVE from Python and also briefly outline how we need to rebuild front-end. Please refer to the TGVE docs or Create React App for more. You also need to be familiar with working with Flask but we take that as given as you are reading this entry. For now [this](https://stackoverflow.com/a/45634550) simple Python script slightly modified should be enough:
 
 ```python
 # tgve.py
