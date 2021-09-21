@@ -1,6 +1,6 @@
 Doc In Progress (DIP)
 
-* Last updated: 20th Sep 2021
+* Last updated: 21st Sep 2021
 * Min TGVE version: 1.3.4-beta.1
 
 This may sound obvious to experts but I am sure there are people out there who might ask whether it is possible to use the front-end (npm package) in a Flas app?
@@ -54,7 +54,16 @@ We just need to run `python tgve.py` assuming you saved the script in `tgve.py` 
 Just like any other web application, we can setup our data end-points and let TGVE know about it and deploy the application in a Python environment. Let's say we like to serve a simple GeoJSON file of United Kingdom's Upper Tier Local Authority geographies in a file named `las.geojson`, so long as we can serve this as JSON, TGVE should be able to parse it ([CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) permitting).
 
 ### Rebuild TGVE
-If we rebuild our app with our Flask as the "origin" then we should not hit CORS as by default Flask has CORS turned on, and it seems enabling CORS requires some work. So let us rebuild TGVE with (see the repository's README for more):
+If we rebuild our app with our Flask as the "origin" then we should not hit CORS as by default Flask has CORS turned on, and it seems enabling CORS requires some work. 
+
+Before we go any further, the `eatlas-template` package.json file has an entry which is specifically set for GitHub pages and we need to remove it. Remove the linke:
+
+```json
+  //}, also remove the preceding comma after the curly braces
+  "homepage": "https://tgve.github.io/eatlas-template"
+```
+
+Now we are ready to rebuild the application, let us rebuild TGVE with (see the repository's README for more):
 ```js
 cd path_to_template_repo # your local clone
 yarn # get the deps
