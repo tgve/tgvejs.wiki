@@ -12,6 +12,8 @@ Turing Geovisualization Engine
   - [Roadmap](#roadmap)
   - [References](#references)
 
+* Last updated: 21st Sep 2021
+
 ## Introduction
 
 Turing Geovisualization Engine (TGVe or eAtlas for short) is a decoupled
@@ -35,7 +37,7 @@ using easy to use techqniues (Roadmap Wiki entry coming).
 
 ## npm package
 
-Currently these variables can be passed to the eAtlas app:
+Some of variables that can be passed to an eAtlas app are (for the full list please see the [npm package](https://www.npmjs.com/package/eatlas) README file):
 
   - `data` valid geojson object.
 
@@ -156,6 +158,9 @@ screenshot:
 
 You can also use the "full-template" repository to run on your local/production environment:
 https://github.com/tgve/full-template
+
+## Using Flask (Python)
+Please see [this](https://github.com/tgve/eAtlas/wiki/Using-TGVE-in-Flask-(Python)) Wiki entry for using TGVE in a Flask app.
 
 ## Using npm
 
