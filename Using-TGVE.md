@@ -154,6 +154,9 @@ In RStudio you should now be able to see something like following
 screenshot:
 <img width="100%" alt="RStuio viewer showing eAtlas" src="https://user-images.githubusercontent.com/408568/81685038-9452c100-944f-11ea-946c-795ef70791b3.png">
 
+You can also use the "full-template" repository to run on your local/production environment:
+https://github.com/tgve/full-template
+
 ## Using npm
 
 For an example how to import eAtlas npm package checkout the
