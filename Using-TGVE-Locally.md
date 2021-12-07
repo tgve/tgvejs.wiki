@@ -1,3 +1,6 @@
+2021-12-07
+
+> In light of the changes in the TGVE and the [new R package](https://github.com/tgve/tgver), this Wiki might not be the easiest way of using the TGVE as a full sack application. Please see the [R package](https://github.com/tgve/tgver) for details.
 
 2021-05-18
 
