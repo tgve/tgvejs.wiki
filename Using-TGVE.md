@@ -125,6 +125,8 @@ University of Leeds and the template repo as well.
 
 ## Using docker
 
+> This section will be updated soon (edited 17th Jan 2022)
+
 This is the method of using the full application. It means you can
 update the data served and also add your own backend connections, data
 workflows and more by leveraging the power of R langague.
@@ -136,8 +138,6 @@ RStudio) is rather new and the stable release came out in
 [Sep 2020](https://github.com/rstudio/plumber/releases/tag/v1.0.0). The
 Dockerfile has gone through few versions and this should be expected as
 underlying libraries change and grow.
-
-Currently the ready to use (with default dataset) images are hosted at.
 
 ## Using R package
 
