@@ -1,6 +1,3 @@
-Turing Geovisualization Engine
-================
-
 ## Deployed instance
 There is an instance of the TGVE at GitHub pages with [latest](https://www.npmjs.com/package/eatlas) version using which we can pass data source URLs to be parsed by the TGVE. The instance is at https://tgve.github.io/eatlas-template. You can pass your own geospatial data URL as `defaultURL=url` parameter as follows:
 
@@ -177,31 +174,3 @@ least 3x performance boost over Firefox, Chrome and Safari. We were able
 to load 3.5m crash points in a Tauri run eAtlas `v.1.0.0-beta.1` `dmg`
 app on macOS Big Sur with 16GB RAM. `<TODO: add instructions to
 reproduce this somehwere>`
-
-## Roadmap
-
-Current version of the app has limited functionality. However, these are
-the major functionality that the eAtlas is hoped to have:
-
-  - Multiple layers: Currently adding data replaces what is already in
-    the application.
-
-  - Configuration settings: changes variety of settings in the app
-    should be possible via `yml`, `env` or some other way. This can also
-    be synced with browser cookies to make it easier for users/analysts.
-    Currently in version `1.1.0-beta.0` of the npm package the
-    application supports limited settings.
-
-  - Smarter filtering: currently the filtering relies on matching
-    key-value pairs, this can be extended to ranges and more. One other
-    area of filtering is spatial filtering. The required
-    packages/libraries are there and there is already a basic example of
-    filtering “lines” implemented.
-
-  - Basic data wrangling: one of the showcases “hard-coded” in the
-    application does a simple conversion of seconds to minutes column to
-    generate meaningful
-    [isochrones](https://en.wikipedia.org/wiki/Isochrone_map).
-
-  - Reconsider `geojson` as the central data format of the application
-    and how buffer (unit arrays) can boost performance of eAtlas.
