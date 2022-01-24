@@ -2,7 +2,6 @@ Turing Geovisualization Engine
 ================
 
   - [Introduction](#introduction)
-  - [Anywhere](#anywhere)
   - [npm package](#npm-package)
   - [Using GitHub pages](#using-github-pages)
   - [Using docker](#using-docker)
@@ -13,7 +12,7 @@ Turing Geovisualization Engine
   - [Roadmap](#roadmap)
   - [References](#references)
 
-## Anywhere
+## Deployed instance
 There is an instance of the TGVE at GitHub pages with [latest](https://www.npmjs.com/package/eatlas) version using which we can pass data source URLs to be parsed by the TGVE. The instance is at https://tgve.github.io/eatlas-template. You can pass your own geospatial data URL as `defaultURL=url` parameter as follows:
 
 ```sh
