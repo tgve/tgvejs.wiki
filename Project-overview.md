@@ -5,6 +5,8 @@ into the tool is underpinned by empirically-informed guidelines around
 visualization design and techniques from Geographic Information Science
 (GIScience).
 
+<img width="100%" alt="eAtlas screen shot" src="https://user-images.githubusercontent.com/408568/76419738-c46edc80-6398-11ea-8bbe-496394f90adc.png">
+
 ## Funding
 
 The project is led by Dr [Nik
@@ -14,6 +16,3 @@ Beecham](https://environment.leeds.ac.uk/geography/staff/1003/dr-roger-beecham)
 and funded by the EPSRC via The Alan Turing Institute's AI for Science and
 Government Programme, grant number EP/T001569/1.
 
-### Screenshots/GIFs
-
-<img width="100%" alt="eAtlas screen shot" src="https://user-images.githubusercontent.com/408568/76419738-c46edc80-6398-11ea-8bbe-496394f90adc.png">
