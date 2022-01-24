@@ -96,8 +96,7 @@ docker build -t eatlas .
 docker run -d -p 8000:8001 --name eatlas eatlas
 ```
 
-Use your favourite document server (nginx for example) to proxy requets
-(more later hopefully).
+Use your favourite document server (nginx for example) to proxy requests.
 
 ## Using R package
 
