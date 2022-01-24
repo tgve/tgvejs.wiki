@@ -1,15 +1,8 @@
 In this Wiki entry, you will see how you can run TGVE on your local
-machines provided you have installed both
+machine provided you have installed both
 [R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html) and
 [NodeJS+NPM](https://www.npmjs.com/get-npm), to install them please see
 their respective documentations.
-
-As documented elsewhere, TGVE is powered by R at the backend based on
-[`plumber`](https://www.rplumber.io) APIs and fronted being a “Create
-React App” ([CRA](https://create-react-app.dev)) application. To
-understand exactly what `plumber` is please see its
-[documentations](https://www.rplumber.io) as this entry skips the
-introductory elements of using `plumber`.
 
 ## Clone the repo
 
