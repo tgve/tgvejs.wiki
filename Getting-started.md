@@ -1,5 +1,3 @@
-## Using eAtlas
-
 ### npm package
 
 Current release is in beta for testing of the limited functionality and
