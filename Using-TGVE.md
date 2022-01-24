@@ -154,9 +154,6 @@ gp_plumb()
 
 visit `localhost:8000`
 
-## Using Flask (Python)
-Please see [this](https://github.com/tgve/eAtlas/wiki/Using-TGVE-in-Flask-(Python)) Wiki entry for using TGVE in a Flask app.
-
 ## Using npm
 
 For an example how to import eAtlas npm package checkout the
