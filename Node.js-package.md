@@ -13,7 +13,22 @@ function App() {
 }
 ```
 
-These API variables can be passed to TGVE:
+## Configuration settings
+
+This is a React Component ES Module that can be embedded in your React
+applications. This is an npm package output of TGVE (eAtlas) project.
+
+Currently these variables can be passed to the eAtlas app, each (except
+objects) can be passed as an environment variable like
+`REACT_APP_LAYER_NAME` or when using eAtlas as a component
+`<Eatlas layerName="geojson">`. As of version `1.3.5-beta.0`, they can
+also be passed to the TGVE as URL query parameters. For instance
+`localhost:3000?dark=false`.
+
+The exception is that `leftSidebarContent` cannot be passed as an
+environment variable. For more on passing variables to a React app and
+the prefix of `REACT_App_` please see React docs
+[here](https://create-react-app.dev/docs/adding-custom-environment-variables).
 
 -   `data`: valid geojson object. If a valid GeoJSON object is provided
     both `defaultURL` and `geographyURL` will be ignored, which also
