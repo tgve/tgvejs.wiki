@@ -104,7 +104,7 @@ Use your favourite document server (nginx for example) to proxy requests.
 
 The application is a fully decoupled R + JavaScript two tier application
 which is built on top RStudio’s plumber APIs using an R package called
-[geopumber](https://github.com/ATFutures/geoplumber), which is not yet on CRAN. That means it is an R powered backend API (think Flask in Python) and a ReactJS front end. In future the R backend may be replaced with other choices of backend such as
+[geoplumber](https://github.com/ATFutures/geoplumber), which is not yet on CRAN. That means it is an R powered backend API (think Flask in Python) and a ReactJS front end. In future the R backend may be replaced with other choices of backend such as
 Python or NodeJS.
 
 Once the dependencies of `geoplumber` and particularly the NodeJS system
