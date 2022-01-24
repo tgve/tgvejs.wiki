@@ -27,18 +27,6 @@ Some of variables that can be passed to an eAtlas app are (for the full list ple
 None of the above is necessary and in the current release “Add data”
 button will allow loading data into eAtlas.
 
-## Using Docker
-
-``` sh
-# Dockerfile manages your npm/React build steps
-# REACT_APP_MAPBOX_ACCESS_TOKEN is required but app should run
-docker build -t eatlas .
-# then bind plumber's default 8000 port to any of your choice
-docker run -d -p 8000:8001 --name eatlas eatlas
-```
-
-Use your favourite document server (nginx for example) to proxy requests.
-
 ## Using R package
 
 The application is a fully decoupled R + JavaScript two tier application
