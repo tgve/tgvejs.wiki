@@ -173,5 +173,4 @@ platforms - using virtually any frontend framework in existence.”
 In our experience, running the application in WebAssembly provided at
 least 3x performance boost over Firefox, Chrome and Safari. We were able
 to load 3.5m crash points in a Tauri run eAtlas `v.1.0.0-beta.1` `dmg`
-app on macOS Big Sur with 16GB RAM. `<TODO: add instructions to
-reproduce this somehwere>`
+app on macOS Big Sur with 16GB RAM.
