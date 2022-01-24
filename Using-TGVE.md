@@ -1,3 +1,5 @@
+This pages outlines the different ways to use the eAtlas.
+
 ## Deployed instance
 
 There is an instance of the TGVE at GitHub pages with [latest](https://www.npmjs.com/package/eatlas) version using which we can pass data source URLs to be parsed by the TGVE. The instance is at https://tgve.github.io/eatlas-template. You can pass your own geospatial data URL as `defaultURL=url` parameter as follows:
