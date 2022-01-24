@@ -1,4 +1,4 @@
-There is an instance of the TGVE at GitHub pages with [latest](https://www.npmjs.com/package/eatlas) version using which we can pass data source URLs to be parsed by the TGVE. The instance is at https://tgve.github.io/eatlas-template. You can pass your own geospatial data URL as `defaultURL=url` parameter as follows:
+The latest release of TGVE is hosted on [GitHub Pages](https://tgve.github.io/eatlas-template). You can pass your own geospatial data URL as `defaultURL=url` parameter as follows:
 
 ```sh
 https://tgve.github.io/eatlas-template?defaultURL=https://raw.githubusercontent.com/layik/eatlas-data/main/casualties_100.geojson
