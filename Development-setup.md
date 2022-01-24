@@ -13,7 +13,9 @@ The frontend is a
 [`create-react-app`](https://create-react-app.dev/docs/getting-started/)
 (CRA) so all the standard commands of CRA applies.
 
-## Hosting your own copy of the app using GitHub Pages
+## Instantiating the template repository
+
+To hosting your own copy of the app using GitHub Pages:
 
 1.  Create repo from this
     [template](https://github.com/layik/eatlas-template)
