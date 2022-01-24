@@ -1,10 +1,3 @@
-Doc In Progress (DIP)
-
-* Last updated: 21st Sep 2021
-* Min TGVE version: 1.3.4-beta.1
-
-This may sound obvious to experts but I am sure there are people out there who might ask whether it is possible to use the front-end (npm package) in a Flas app?
-
 ## What is Flask?
 
 Flask is a Python based web application "micro" framework and R's `plumber` is inspired by it. From the v2 [docs](https://flask.palletsprojects.com/en/2.0.x/foreword/):
