@@ -86,21 +86,18 @@ University of Leeds and the template repo as well.
 
 <img width="100%" alt="guide-shot" src="https://user-images.githubusercontent.com/408568/108049506-44d59d00-7040-11eb-9f4e-0a083829bfa5.png">
 
-## Using docker
+## Using Docker
 
-> This section will be updated soon (edited 17th Jan 2022)
+``` sh
+# Dockerfile manages your npm/React build steps
+# REACT_APP_MAPBOX_ACCESS_TOKEN is required but app should run
+docker build -t eatlas .
+# then bind plumber's default 8000 port to any of your choice
+docker run -d -p 8000:8001 --name eatlas eatlas
+```
 
-This is the method of using the full application. It means you can
-update the data served and also add your own backend connections, data
-workflows and more by leveraging the power of R langague.
-
-It also means you would need some knowledge of R to be able to write
-such data workflows. The
-[`plumber`](https://github.com/rstudio/plumber/) package (now owned by
-RStudio) is rather new and the stable release came out in
-[Sep 2020](https://github.com/rstudio/plumber/releases/tag/v1.0.0). The
-Dockerfile has gone through few versions and this should be expected as
-underlying libraries change and grow.
+Use your favourite document server (nginx for example) to proxy requets
+(more later hopefully).
 
 ## Using R package
 
