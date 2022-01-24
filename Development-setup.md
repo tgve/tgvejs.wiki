@@ -29,7 +29,7 @@ To host your own copy of the app using GitHub Pages:
 
 3.  Once first actions build is finished, a `gh-actions` is built,
     enable gh-pages by assigning branch `gh-pages` and `root` as the
-    directorry as shown below:
+    directory as shown below:
     <img width="100%" style="border:1px solid" alt="setup github pages" src="https://user-images.githubusercontent.com/408568/109220743-39f1d980-77b1-11eb-9bd0-4b5e183854d5.png">
 
 Your new repository’s github pages URL would be:
