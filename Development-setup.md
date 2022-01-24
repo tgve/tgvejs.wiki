@@ -35,16 +35,16 @@ To hosting your own copy of the app using GitHub Pages:
 Your new repository’s github pages URL would be:
 `https://OWNER.github.io/NEW_REPO`.
 
-What did we do? The repo you setup has a branch called `gh-pages` which
-github uses to serve. The “actions” in the template generates a
-production ready app which pulls data from the link added in step (2).
+What did we do? The repo you set up has a branch called `gh-pages` which
+GitHub uses to serve. The GitHub Actions workflows generate a
+production-ready app which pulls data from the link added in step (2).
 The following screenshot shows a repo with owner “layik” and repository
 name “eAtlas”. Your new instance will replace these two values with your
 repository obtained from GitHub APIs.
 
 <blockquote>
 
-Remember it takes time for the new github pages to load. This is
+Remember it takes time for the new GitHub Pages to load. This is
 entirely dependent on GitHub’s internal workflows.
 
 </blockquote>
