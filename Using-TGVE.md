@@ -2,6 +2,24 @@ This pages outlines the different ways to use the eAtlas.
 
 ## npm package
 
+For an example how to import eAtlas npm package checkout the
+[`eatlas-template`](https://github.com/layik/eatlas-template) repo
+mentioned above. Following is a snipped of ReactJS from the
+`eatlas-template` repo:
+
+``` javascript
+import React from 'react';
+import Eatlas from 'eatlas';
+
+import './App.css';
+
+function App() {
+  return (
+    <Eatlas defaultURL={process.env.REACT_APP_DEFAULT_URL}/>
+  );
+}
+```
+
 Some of variables that can be passed to an eAtlas app are (for the full list please see the [npm package](https://www.npmjs.com/package/eatlas) README file):
 
   - `data` valid geojson object.
@@ -80,23 +98,3 @@ gp_plumb()
 ```
 
 visit `localhost:8000`
-
-## Using npm
-
-For an example how to import eAtlas npm package checkout the
-[`eatlas-template`](https://github.com/layik/eatlas-template) repo
-mentioned above. Following is a snipped of ReactJS from the
-`eatlas-template` repo:
-
-``` javascript
-import React from 'react';
-import Eatlas from 'eatlas';
-
-import './App.css';
-
-function App() {
-  return (
-    <Eatlas defaultURL={process.env.REACT_APP_DEFAULT_URL}/>
-  );
-}
-```
