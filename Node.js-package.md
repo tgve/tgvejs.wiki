@@ -19,7 +19,7 @@ function App() {
 Currently these variables can be passed to the eAtlas app, each (except
 objects) can be passed as an environment variable like
 `REACT_APP_LAYER_NAME` or when using eAtlas as a component
-`<Eatlas layerName="geojson">`. As of version `1.3.5-beta.0`, they can
+`<Eatlas layerName="geojson">`. They can
 also be passed to the TGVE as URL query parameters. For instance
 `localhost:3000?dark=false`.
 
