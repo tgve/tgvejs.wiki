@@ -2,10 +2,7 @@ This pages outlines the different ways to use the eAtlas.
 
 ## npm package
 
-For an example how to import eAtlas npm package checkout the
-[`eatlas-template`](https://github.com/layik/eatlas-template) repo
-mentioned above. Following is a snipped of ReactJS from the
-`eatlas-template` repo:
+For an example how to import the `eAtlas` npm package, see the `tgve/app` repo. Following is a snippet of ReactJS from that repo:
 
 ``` javascript
 import React from 'react';
