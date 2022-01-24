@@ -1,4 +1,4 @@
-### tgve/eAtlas repository
+## tgve/eAtlas repository
 
 To run the front end only without need for the backend, having cloned
 the `eAtlas` repo:
