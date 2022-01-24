@@ -1,6 +1,6 @@
 ### tgve/eAtlas repository
 
-To run the front end only without need for the backend (why would you do that?), having cloned
+To run the front end only without need for the backend, having cloned
 the `eAtlas` repo:
 
 ``` js
