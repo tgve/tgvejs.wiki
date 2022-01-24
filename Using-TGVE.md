@@ -13,24 +13,6 @@ Turing Geovisualization Engine
   - [Roadmap](#roadmap)
   - [References](#references)
 
-* Last updated: 21st Sep 2021
-
-## Introduction
-
-Turing Geovisualization Engine (TGVe or eAtlas for short) is a decoupled
-JavaScript and R application that can be used as a complete
-server-client application or just as a front-end stand-alone
-application. This document outlines the different ways to use the
-eAtlas.
-
-The TGVE is a web based interactive visual analytics tool built on
-modern web stack of technologies. The visual views and interaction
-mechanisms designed into the tool is underpinned by empirically-informed
-guidelines around visual perception from cognitive science and the
-information visualization domain. Additionally, techniques from
-geographic information science (GIScience) and related domains is used
-to implement techniques for automatic aggregation of temporal and
-spatial data.
 
 Current version of the eAtlas does not provide much customisation out of
 the box. However, it is in the planned work to provide configurations
