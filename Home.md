@@ -5,12 +5,6 @@ into the tool is underpinned by empirically-informed guidelines around
 visualization design and techniques from Geographic Information Science
 (GIScience).
 
-There are some
-[notes](https://github.com/layik/eAtlas/blob/master/notes/project_planning.md)
-to read. These are thoughts and background reading material as we take
-steps towards understanding what an “interdependent” eAtlas might be.
-Would it be “Turing Geovisualization Engine”?
-
 ## Using eAtlas
 
 ### npm package
