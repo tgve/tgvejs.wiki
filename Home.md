@@ -11,6 +11,29 @@ spatial data.
 
 <img width="100%" alt="eAtlas screen shot" src="https://user-images.githubusercontent.com/408568/76419738-c46edc80-6398-11ea-8bbe-496394f90adc.png">
 
+## Example applications
+
+As researchers at the University of Leeds, we have vast amount of data
+which require scalable solutions such as the eAtlas. One of these is
+SPENSER `<NIK's help would be great here>`. To dive into the dataset
+read this short blogpost [here](https://layik.github.io/spenser).
+
+### SPENSER
+
+The application is served from an 8GB Ubuntu server from Germany on
+hosting company Hetzner’s datacenter. The deployment is all done in
+Docker and any chance in data can be fully automated.
+
+``` r
+# knitr::include_url("https://geospenser.com/index.html")
+```
+
+To see SPENSER visit: [www.geospenser.com](https://geospenser.com)
+
+### SaferActive
+
+See [SaferActive home page](https://saferactive.github.io/).
+
 ## Funding
 
 The project is led by Dr [Nik
