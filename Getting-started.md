@@ -1,11 +1,5 @@
 This document outlines the different ways to use the eAtlas.
 
-### npm package
-
-Current release is in beta for testing of the limited functionality and
-API offered by the codebase. Just like this source code, for now the
-package is released under `layik`’s account.
-
 ### R
 
 The whole application is a
