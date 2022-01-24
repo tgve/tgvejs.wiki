@@ -4,7 +4,21 @@ machine provided you have installed both
 [NodeJS+NPM](https://www.npmjs.com/get-npm), to install them please see
 their respective documentations.
 
-## Clone the repo
+## Using Docker
+
+``` sh
+# Dockerfile manages your npm/React build steps
+# REACT_APP_MAPBOX_ACCESS_TOKEN is required but app should run
+docker build -t eatlas .
+# then bind plumber's default 8000 port to any of your choice
+docker run -d -p 8000:8001 --name eatlas eatlas
+```
+
+Use your favourite document server (nginx for example) to proxy requests.
+
+## Other method
+
+### Clone the repo
 
 You can clone the “master” branch or any other branch you want to run (except the npm branch).
 
@@ -29,7 +43,7 @@ gp_is_wd_geoplumber()
 
     ## [1] TRUE
 
-## Get some data
+### Get some data
 
 Let us get some data, this
 [csv](https://raw.githubusercontent.com/layik/eatlas-data/main/ukcovid-0104-0505-2021.csv)
@@ -77,7 +91,7 @@ Notes:
 > We placed both files under the `R` directory for reasons you will see
 > next.
 
-## Run
+### Run
 
 We can start the backend, as documented elsewhere, using the simple
 `run.R` file:
