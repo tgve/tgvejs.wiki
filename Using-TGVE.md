@@ -179,8 +179,7 @@ function App() {
 Compiling JS applications to WebAssembly (Haas et al. 2017) is becoming
 main stream and there are application which not only facilitate this but
 also provide frameworks to run applications like the eAtlas on natively
-bypassing browsers. One of these solutions is called Tauri (“What Is
-Tauri? Tauri Studio” n.d.), the developers introduce it as “Tauri is a
+bypassing browsers. One of these solutions is called [Tauri](https://tauri.studio/docs/about/intro/); the developers introduce it as “a
 toolkit that helps developers make applications for the major desktop
 platforms - using virtually any frontend framework in existence.”
 
