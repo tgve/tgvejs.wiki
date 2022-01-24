@@ -13,11 +13,6 @@ Turing Geovisualization Engine
   - [Roadmap](#roadmap)
   - [References](#references)
 
-
-Current version of the eAtlas does not provide much customisation out of
-the box. However, it is in the planned work to provide configurations
-using easy to use techqniues (Roadmap Wiki entry coming).
-
 ## Anywhere
 There is an instance of the TGVE at GitHub pages with [latest](https://www.npmjs.com/package/eatlas) version using which we can pass data source URLs to be parsed by the TGVE. The instance is at https://tgve.github.io/eatlas-template. You can pass your own geospatial data URL as `defaultURL=url` parameter as follows:
 
