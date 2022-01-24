@@ -1,6 +1,6 @@
 ### eAtlas setup
 
-To run the front end only without needs for the backend, having cloned
+To run the front end only without need for the backend, having cloned
 the `eAtlas` repo:
 
 ``` js
