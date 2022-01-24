@@ -15,7 +15,7 @@ The frontend is a
 
 ## Instantiating the template repository
 
-To hosting your own copy of the app using GitHub Pages:
+To host your own copy of the app using GitHub Pages:
 
 1.  Create repo from this
     [template](https://github.com/layik/eatlas-template)
