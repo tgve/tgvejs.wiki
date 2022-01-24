@@ -1,17 +1,6 @@
 Turing Geovisualization Engine
 ================
 
-  - [Introduction](#introduction)
-  - [npm package](#npm-package)
-  - [Using GitHub pages](#using-github-pages)
-  - [Using docker](#using-docker)
-  - [Using R package](#using-r-package)
-  - [Using npm](#using-npm)
-  - [Outside the browser](#outside-the-browser)
-  - [Showcases](#showcases)
-  - [Roadmap](#roadmap)
-  - [References](#references)
-
 ## Deployed instance
 There is an instance of the TGVE at GitHub pages with [latest](https://www.npmjs.com/package/eatlas) version using which we can pass data source URLs to be parsed by the TGVE. The instance is at https://tgve.github.io/eatlas-template. You can pass your own geospatial data URL as `defaultURL=url` parameter as follows:
 
@@ -189,29 +178,6 @@ to load 3.5m crash points in a Tauri run eAtlas `v.1.0.0-beta.1` `dmg`
 app on macOS Big Sur with 16GB RAM. `<TODO: add instructions to
 reproduce this somehwere>`
 
-## Showcases
-
-As researchers at the University of Leeds, we have vast amount of data
-which require scalable solutions such as the eAtlas. One of these is
-SPENSER `<NIK's help would be great here>`. To dive into the dataset
-read this short blogpost [here](https://layik.github.io/spenser).
-
-### SPENSER
-
-The application is served from an 8GB Ubuntu server from Germany on
-hosting company Hetzner’s datacenter. The deployment is all done in
-Docker and any chance in data can be fully automated.
-
-``` r
-# knitr::include_url("https://geospenser.com/index.html")
-```
-
-To see SPENSER visit: [www.geospenser.com](https://geospenser.com)
-
-### SaferActive
-
-`<get text from project>`
-
 ## Roadmap
 
 Current version of the app has limited functionality. However, these are
@@ -251,13 +217,6 @@ Holman, Dan Gohman, Luke Wagner, Alon Zakai, and JF Bastien. 2017.
 “Bringing the Web up to Speed with Webassembly.” In *Proceedings of
 the 38th Acm Sigplan Conference on Programming Language Design and
 Implementation*, 185–200.
-
-</div>
-
-<div id="ref-tauri">
-
-“What Is Tauri? Tauri Studio.” n.d. Accessed February 27, 2021.
-<https://tauri.studio/en/docs/about/intro>.
 
 </div>
 
