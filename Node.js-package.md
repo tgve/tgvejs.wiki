@@ -1,4 +1,5 @@
-For an example how to import the `eAtlas` npm package, see the `tgve/app` repo. Following is a snippet of ReactJS from that repo:
+This is a React Component ES Module that can be embedded in your React
+applications, as an Node.js package. For an example how to import the `eAtlas` package using `npm`, see the `tgve/app` repo. Following is a snippet of ReactJS from that repo:
 
 ``` javascript
 import React from 'react';
@@ -14,9 +15,6 @@ function App() {
 ```
 
 ## Configuration settings
-
-This is a React Component ES Module that can be embedded in your React
-applications. This is an npm package output of TGVE (eAtlas) project.
 
 Currently these variables can be passed to the eAtlas app, each (except
 objects) can be passed as an environment variable like
