@@ -6,8 +6,13 @@ their respective documentations.
 
 ## Clone the repo
 
-Clone the “master” branch or any other branch you want to run
-(except the `npm` branch).
+You can clone the “master” branch or any other branch you want to run (except the npm branch).
+
+``` r
+tgve <- file.path(tempdir(), "eAtlas")
+system(paste0("git clone https://github.com/layik/eAtlas ", tgve))
+setwd(tgve)
+```
 
 Remember that the TGVE is a
 [`geoplumber`](https://atfutures.github.io/geoplumber/index.html)
