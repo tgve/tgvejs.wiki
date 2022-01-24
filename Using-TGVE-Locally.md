@@ -1,13 +1,3 @@
-2022-01-17
-
-> In light of further changes in this repository, this Wiki entry might be deleted. Whilst these changes are happening, the rest of this Wiki `may` work with `master` branch. Please use the [`full-template`](https://github.com/tgve/full-template) repository and follow the instructions.
-
-2021-12-07
-
-> In light of the changes in the TGVE and the [new R package](https://github.com/tgve/tgver), this Wiki might not be the easiest way of using the TGVE as a full sack application. Please see the [R package](https://github.com/tgve/tgver) for details.
-
-2021-05-18
-
 In this Wiki entry, you will see how you can run TGVE on your local
 machines provided you have installed both
 [R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html) and
