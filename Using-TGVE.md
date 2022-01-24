@@ -165,7 +165,7 @@ function App() {
 
 ## Outside the browser
 
-Compiling JS applications to WebAssembly (Haas et al. 2017) is becoming
+Compiling JS applications to [WebAssembly](https://dl.acm.org/doi/10.1145/3062341.3062363) is becoming
 main stream and there are application which not only facilitate this but
 also provide frameworks to run applications like the eAtlas on natively
 bypassing browsers. One of these solutions is called [Tauri](https://tauri.studio/docs/about/intro/); the developers introduce it as “a
@@ -205,19 +205,3 @@ the major functionality that the eAtlas is hoped to have:
 
   - Reconsider `geojson` as the central data format of the application
     and how buffer (unit arrays) can boost performance of eAtlas.
-
-## References
-
-<div id="refs" class="references hanging-indent">
-
-<div id="ref-haas2017bringing">
-
-Haas, Andreas, Andreas Rossberg, Derek L Schuff, Ben L Titzer, Michael
-Holman, Dan Gohman, Luke Wagner, Alon Zakai, and JF Bastien. 2017.
-“Bringing the Web up to Speed with Webassembly.” In *Proceedings of
-the 38th Acm Sigplan Conference on Programming Language Design and
-Implementation*, 185–200.
-
-</div>
-
-</div>
