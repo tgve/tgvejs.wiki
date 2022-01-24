@@ -13,7 +13,7 @@ The frontend is a
 [`create-react-app`](https://create-react-app.dev/docs/getting-started/)
 (CRA) so all the standard commands of CRA applies.
 
-## Testing
+### Testing
 
 The package follows `create-react-app` testing kits and uses mainly
 `jest`. Run `npm run test`.
