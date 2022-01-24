@@ -133,7 +133,26 @@ screenshot:
 <img width="100%" alt="RStuio viewer showing eAtlas" src="https://user-images.githubusercontent.com/408568/81685038-9452c100-944f-11ea-946c-795ef70791b3.png">
 
 You can also use the "full-template" repository to run on your local/production environment:
-https://github.com/tgve/full-template
+https://github.com/tgve/full-template.
+
+Here are some additional R instructions that for running the app using `geoplumber`; not sure how they relate to the above:
+
+  - (optional) will be looking for a Mapbox API key, having obtained a
+    Mapbox API key in `.env.local` file using variable name:
+    `REACT_APP_MAPBOX_ACCESS_TOKEN = 'API_KEY'`
+
+  - change the `PRD_URL` in the `Constants.js` file to `localhost:8000`.
+    Default value is `https://layik.github.io/eAtlas` for this repo to
+    publish on GitHub pages.
+
+Then you can run
+
+``` r
+library(geoplumber)
+gp_plumb()
+```
+
+visit `localhost:8000`
 
 ## Using Flask (Python)
 Please see [this](https://github.com/tgve/eAtlas/wiki/Using-TGVE-in-Flask-(Python)) Wiki entry for using TGVE in a Flask app.
