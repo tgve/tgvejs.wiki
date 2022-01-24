@@ -160,17 +160,3 @@ function App() {
   );
 }
 ```
-
-## Outside the browser
-
-Compiling JS applications to [WebAssembly](https://dl.acm.org/doi/10.1145/3062341.3062363) is becoming
-main stream and there are application which not only facilitate this but
-also provide frameworks to run applications like the eAtlas on natively
-bypassing browsers. One of these solutions is called [Tauri](https://tauri.studio/docs/about/intro/); the developers introduce it as “a
-toolkit that helps developers make applications for the major desktop
-platforms - using virtually any frontend framework in existence.”
-
-In our experience, running the application in WebAssembly provided at
-least 3x performance boost over Firefox, Chrome and Safari. We were able
-to load 3.5m crash points in a Tauri run eAtlas `v.1.0.0-beta.1` `dmg`
-app on macOS Big Sur with 16GB RAM.
