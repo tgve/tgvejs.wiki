@@ -21,16 +21,6 @@ The package follows `create-react-app` testing kits and uses mainly
 
 ## tvge/app repository
 
-To host your own copy of the app using GitHub Pages:
-
-3.  Once first actions build is finished, a `gh-actions` is built,
-    enable gh-pages by assigning branch `gh-pages` and `root` as the
-    directory as shown below:
-    <img width="100%" style="border:1px solid" alt="setup github pages" src="https://user-images.githubusercontent.com/408568/109220743-39f1d980-77b1-11eb-9bd0-4b5e183854d5.png">
-
-Your new repository’s github pages URL would be:
-`https://OWNER.github.io/NEW_REPO`.
-
 What did we do? The repo you set up has a branch called `gh-pages` which
 GitHub uses to serve. The GitHub Actions workflows generate a
 production-ready app which pulls data from the link added in step (2).
