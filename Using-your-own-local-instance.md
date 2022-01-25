@@ -1,9 +1,3 @@
-In this Wiki entry, you will see how you can run TGVE on your local
-machine provided you have installed both
-[R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html) and
-[NodeJS+NPM](https://www.npmjs.com/get-npm), to install them please see
-their respective documentations.
-
 ## Using Docker
 
 ``` sh
