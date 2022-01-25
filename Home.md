@@ -22,8 +22,7 @@ spatial data.
 
 As researchers at the University of Leeds, we have vast amount of data
 which require scalable solutions such as the eAtlas. One of these is
-SPENSER `<NIK's help would be great here>`. To dive into the dataset
-read this short blogpost [here](https://layik.github.io/spenser).
+SPENSER. To dive into the dataset read this short blogpost [here](https://layik.github.io/spenser).
 
 ### SPENSER
 
