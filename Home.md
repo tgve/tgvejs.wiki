@@ -15,6 +15,7 @@ spatial data.
 | ---- | ---- |
 | Node.js package | [tgve/eAtlas](https://github.com/tgve/eAtlas) |
 | R package | [tgve/tgver](https://github.com/tgve/tgver) |
+| Application template | [tgve/app](https://github.com/tgve/app) |
 
 <img width="100%" alt="eAtlas screen shot" src="https://user-images.githubusercontent.com/408568/76419738-c46edc80-6398-11ea-8bbe-496394f90adc.png">
 
