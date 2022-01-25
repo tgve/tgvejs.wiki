@@ -23,10 +23,6 @@ The package follows `create-react-app` testing kits and uses mainly
 
 To host your own copy of the app using GitHub Pages:
 
-1.  Create repo from this
-    [template](https://github.com/layik/eatlas-template)
-    <img width="100%" style="border:1px solid" alt="create repo from template" src="https://user-images.githubusercontent.com/408568/109291248-a8ba4b80-7820-11eb-9054-5b8fb6f38f82.png">
-
 3.  Once first actions build is finished, a `gh-actions` is built,
     enable gh-pages by assigning branch `gh-pages` and `root` as the
     directory as shown below:
