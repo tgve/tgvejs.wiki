@@ -63,6 +63,8 @@ on the horizon:
   - Reconsider `geojson` as the central data format of the application
     and how buffer (unit arrays) can boost performance of eAtlas.
 
+  - More configuration options, for disabling the sidebar, defining sidebar contents, and customizing the default visualizations.
+
 ### Development plan
 
 See the vignette called
