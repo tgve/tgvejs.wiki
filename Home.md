@@ -72,6 +72,11 @@ See the vignette called
 
 See the TGVE [Contributor Code of Conduct](https://github.com/tgve/tgver/blob/master/CODE_OF_CONDUCT.md).
 
+## Package Status
+
+This package is part of ongoing research at the University of Leeds, is provided “as is” and is likely to be changed without
+warning to meet the research needs of the University.
+
 ## Funding
 
 The project is led by Dr [Nik
