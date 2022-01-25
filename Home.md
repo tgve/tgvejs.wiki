@@ -68,6 +68,10 @@ on the horizon:
 Please see the vignette called
 [dev-plan](https://tgve.github.io/tgver/articles/dev-plan.html) for details.
 
+## Contributing
+
+The `tgve` packages is released with a [Contributor Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## Funding
 
 The project is led by Dr [Nik
