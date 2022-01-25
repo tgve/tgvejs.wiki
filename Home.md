@@ -70,7 +70,7 @@ Please see the vignette called
 
 ## Contributing
 
-The `tgve` packages is released with a [Contributor Code of Conduct](https://github.com/tgve/tgver/blob/master/CODE_OF_CONDUCT.md).
+See the TGVE [Contributor Code of Conduct](https://github.com/tgve/tgver/blob/master/CODE_OF_CONDUCT.md).
 
 ## Funding
 
