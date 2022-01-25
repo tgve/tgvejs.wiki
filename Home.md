@@ -9,6 +9,12 @@ visualization design and techniques from Geographic Information Science
 to implement automatic aggregation of temporal and
 spatial data.
 
+## Key components
+
+| Component | Repo |
+| ---- | ---- |
+| Node.js package | [tgve/eAtlas](https://github.com/tgve/eAtlas) |
+
 <img width="100%" alt="eAtlas screen shot" src="https://user-images.githubusercontent.com/408568/76419738-c46edc80-6398-11ea-8bbe-496394f90adc.png">
 
 ## Example applications
