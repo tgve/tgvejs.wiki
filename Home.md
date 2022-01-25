@@ -63,6 +63,11 @@ on the horizon:
   - Reconsider `geojson` as the central data format of the application
     and how buffer (unit arrays) can boost performance of eAtlas.
 
+### Development plan
+
+Please see the vignette called
+[“dev-plan”](https://tgve.github.io/tgver/articles/dev-plan.html) for details.
+
 ## Funding
 
 The project is led by Dr [Nik
