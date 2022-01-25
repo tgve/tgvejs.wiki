@@ -65,7 +65,7 @@ on the horizon:
 
 ### Development plan
 
-Please see the vignette called
+See the vignette called
 [dev-plan](https://tgve.github.io/tgver/articles/dev-plan.html) for details.
 
 ## Contributing
