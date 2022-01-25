@@ -9,7 +9,7 @@ visualization design and techniques from Geographic Information Science
 to implement automatic aggregation of temporal and
 spatial data.
 
-<img width=60% alt="eAtlas screen shot" src="https://user-images.githubusercontent.com/408568/76419738-c46edc80-6398-11ea-8bbe-496394f90adc.png">
+<img width=70% alt="eAtlas screen shot" src="https://user-images.githubusercontent.com/408568/76419738-c46edc80-6398-11ea-8bbe-496394f90adc.png">
 
 ## Key components
 
